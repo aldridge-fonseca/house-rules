@@ -620,10 +620,3 @@ source .venv/bin/activate
 HR_NOTEBOOK_SKIP_LIVE=1 jupyter nbconvert --to notebook --execute --inplace notebooks/house_rules_eval.ipynb
 ```
 
-## Data and licenses
-
-Code is MIT (see `LICENSE`). Prepared datasets under `data/` keep their
-original licenses (NVIDIA Nemotron-3.5 Content Safety CC-BY-4.0, Aegis 2.0
-CC-BY-4.0, OpenAI Moderation MIT, WildGuardTest ODC-BY, XSTest CC-BY-4.0,
-HatemojiCheck CC-BY-4.0, VLGuard MIT) — see `data/README.md` and
-`data/BENCHMARKS.md` for sources, counts, and terms.
