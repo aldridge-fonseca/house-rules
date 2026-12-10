@@ -2,7 +2,7 @@
 
 **Your safety policy, enforced.** House Rules is an auditable content-moderation pipeline that classifies chat text as `safe` or `unsafe` under an explicit policy, with taxonomy categories, route logs, latency, and cost recorded for every verdict.
 
-The production design uses NVIDIA Nemotron models served by Fireworks AI: deterministic normalization and rules first, a LoRA-tuned Nemotron Nano specialist second, and a larger Nemotron Ultra model only for uncertain gray-zone cases. The repository also includes offline mocks, cached demo receipts, evaluation receipts, and frontier-model baselines.
+The evaluated design uses NVIDIA Nemotron models served by Fireworks AI: deterministic normalization and rules first, a LoRA-tuned Nemotron Nano specialist second, and a larger Nemotron Ultra model only for uncertain gray-zone cases. The repository also includes offline mocks, cached demo receipts, evaluation receipts, and frontier-model baselines.
 
 Built as a hackathon project and continued as post-hackathon work. The original submission narrative and pitch materials are archived in [`docs/hackathon-submission.md`](docs/hackathon-submission.md) and [`docs/hackathon/pitch/`](docs/hackathon/pitch/).
 
