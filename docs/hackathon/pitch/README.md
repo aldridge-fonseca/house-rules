@@ -1,10 +1,10 @@
-# House Rules — pitch deck
+# House Rules — archived hackathon pitch deck
 
 Typst + [Touying](https://typst.app/universe/package/touying) (16:9). Twelve slides, one file each.
 
 ## Build
 ```bash
-cd pitch
+cd docs/hackathon/pitch
 typst compile pitch.typ pitch.pdf                                 # PDF
 typst compile --format png --ppi 70 pitch.typ 'preview-{p}.png'   # PNG previews
 ```

@@ -1,5 +1,5 @@
 # DRAFT for the unused managed-SFT path (`firectl sftj` / scripts/train_sft.py).
-# The submission adapter was trained with the Fireworks Training API recipe in
+# The published adapter was trained with the Fireworks Training API recipe in
 # scripts/train_api_sft.py --job nano:
 #   rank 8, alpha 32, 1 epoch, lr 1e-4, batch 32,
 #   data/nvidia/filtered/train_sft.jsonl (19,830 rows; --max-examples default None).
@@ -20,7 +20,7 @@ run:
 
 model:
   # This Fireworks page was verified as managed-SFT and deploy eligible.
-  # Check account entitlement, shape, quote, and current catalog before submission.
+  # Check account entitlement, shape, quote, and current catalog before training.
   base_model: accounts/fireworks/models/nemotron-nano-3-30b-a3b
   required_family: nvidia
   fallback:
