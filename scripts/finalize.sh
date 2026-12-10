@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Regenerate the judge report + slide charts + LIVE demo cache in one command.
+# Regenerate the evaluation report + charts + LIVE demo cache in one command.
 # Offline, $0: reads receipts only, makes no model calls, starts no lingering servers.
 #
-#   bash scripts/finalize.sh                     # results/nvidia-v1 (submission receipts)
+#   bash scripts/finalize.sh                     # results/nvidia-v1 (published receipts)
 #   RUN=results/nvidia-v1 VISION=results/vision bash scripts/finalize.sh
 #   SKIP_TESTS=1 bash scripts/finalize.sh        # skip the pytest step
 #   OURS=final bash scripts/finalize.sh          # pin the demo's ours lane
@@ -26,7 +26,7 @@ PY="${PY:-.venv/bin/python}"
 VISION_ARGS=()
 if [ -d "$VISION" ]; then VISION_ARGS=(--vision "$VISION"); else echo "note: no vision run at $VISION" >&2; fi
 
-echo "== 1/4 judge report: $RUN -> $RUN/report/ (+ $IMG_DIR/)"
+echo "== 1/4 evaluation report: $RUN -> $RUN/report/ (+ $IMG_DIR/)"
 "$PY" scripts/make_report.py "$RUN" "${VISION_ARGS[@]}" --png-dir "$IMG_DIR"
 
 echo "== 2/4 demo cache from LIVE receipts"

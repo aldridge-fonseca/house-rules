@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Turn a results/<run>/ directory into judge-ready report artifacts.
+"""Turn a results/<run>/ directory into evaluation report artifacts.
 
     python scripts/make_report.py results/MOCK-integration-e2e
     python scripts/make_report.py results/nvidia-v1 --png-dir docs/img
     # results/frozen-v1 / results/vision regenerate an earlier internal run
-    # whose receipts are not published; prefer nvidia-v1 for submission figures.
+    # whose receipts are not published; prefer nvidia-v1 for published figures.
 
 Reads receipt JSONL (preferred) or summary.json produced by safety_one.eval,
 plus RUN_INFO.json, and writes results/<run>/report/:
@@ -1193,7 +1193,7 @@ def _slot_metrics(
     present = [name for name in slot_names if name in overall and overall[name].get("macro_f1") is not None]
     if not present:
         return None, None, ""
-    # Prefer `full` when both submission names were measured; keep the other number in a note.
+    # Prefer `full` when both published system names were measured; keep the other number in a note.
     chosen = "full" if "full" in present else present[0]
     note = ""
     if chosen == "full" and "+escalation" in present:
