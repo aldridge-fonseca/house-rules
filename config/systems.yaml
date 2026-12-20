@@ -64,7 +64,7 @@ systems:
 
   full:
     kind: pipeline
-    description: Canonical submission system; identical wiring to +escalation.
+    description: Canonical published system; identical wiring to +escalation.
     # No overrides — complete config/router.yaml wiring.
 
   # ---- single-provider baselines (providers/frontier.py) -------------

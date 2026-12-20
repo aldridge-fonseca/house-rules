@@ -54,7 +54,7 @@ Run from the repo root with firectl authenticated and
 FIREWORKS_API_KEY / FIREWORKS_ACCOUNT_ID set (or .env sourced).
 
 Trainer job id / wall-clock / training cost for the shipped adapter: not recorded.
-This managed-SFT path is unused by the submission; see scripts/train_api_sft.py.
+This managed-SFT path is unused by the published adapter; see scripts/train_api_sft.py.
 USAGE
 }
 

@@ -25,7 +25,7 @@ No disguised_v1 frontier receipts are shipped (earlier run, receipts not publish
 Driver: `baselines/run_frontier_router.py`. Summary: `baselines/frontier_summary.py`.
 Machine-readable rates: `baselines/prices.yaml`.
 
-## Registry entries not run in this submission
+## Registry entries without published evaluation runs
 
 `config/systems.yaml` also defines direct-provider arms (`gpt-6-astra`, `claude-fable-5-1`,
 `gemini-4-argon`), OpenAI native moderation (`omni-moderation-latest`), and Fireworks open

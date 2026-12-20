@@ -1,6 +1,6 @@
 # Built on Fireworks AI · NVIDIA Nemotron — receipt evidence
 
-Sponsor-tech page for prize eligibility (Fireworks stack + NVIDIA Best-Use). Every claim cites a path in this repo; nothing here is implied endorsement. Unknowns are marked **not recorded**.
+Evidence map for the Fireworks AI and NVIDIA Nemotron usage behind the published results. Every claim cites a path in this repo; nothing here is implied endorsement. Unknowns are marked **not recorded**.
 
 House Rules runs **every House Rules model call on Fireworks AI**: the tuned specialist and baselines on **dedicated on-demand deployments**, gray-zone escalation and the large zero-shot baseline on **serverless** inference, and the specialist LoRA produced by the **Fireworks Training API**. Frontier GPT/Opus baselines use a third-party token router (not Fireworks) — see [Frontier baselines](#frontier-baselines--access-path-and-pricing-not-fireworks). All NVIDIA models are open **NVIDIA Nemotron** checkpoints, trained on NVIDIA's own content-safety dataset.
 
@@ -42,7 +42,7 @@ Receipt check (median `usage.prompt_tokens`, `nvidia_test` answered rows): `fina
 
 ## NVIDIA models (exact Fireworks model ids) — and why each
 
-| Model | Fireworks model id | Why it is in the submission | How used | Receipt |
+| Model | Fireworks model id | Why it is in the project | How used | Receipt |
 |---|---|---|---|---|
 | **Nemotron Nano 3 30B-A3B** | `accounts/fireworks/models/nemotron-nano-3-30b-a3b` | Small open MoE: cheap to serve on-demand, LoRA-tunable through the Fireworks Training API. Specialist role. | LoRA base; also served untuned on `o4ubjdmu` as an ablation | `config/train.yaml` (`model.base_model`); `results/nvidia-v1/nano-untuned.jsonl` (`prediction.model`) |
 | **Tuned specialist** (LoRA artifact on Nano) | `accounts/kldjalkdjwwpadjapdj/models/safety-one-nano-safety` | Tuned on NVIDIA's own safety data; beats the ~18× larger Ultra zero-shot by **+10.8 macro-F1 [+9.4, +12.4]** at ~half the $/msg | Default + multilingual lanes; deployments `qd2gx85j`, `ier7tjje`, `we32k66w` | `results/nvidia-v1/OURS_SUMMARY.md` (paired test vs `ultra-untuned`); `final.jsonl`, `specialist-only.jsonl`, `demo/cached/results.jsonl` |
@@ -241,8 +241,8 @@ Frontier router spend in `results/spend.json` is **not** Fireworks and is omitte
 
 - No claim that managed `firectl sftj` completed.
 - No claim that Fireworks dataset upload succeeded for the final adapter.
-- No claim that System One / decision-loop training ran on the submission model.
+- No claim that System One / decision-loop training ran on the published model.
 - No claim that Muse Glimmer or Nemotron Lightning appear in the shipped LIVE text results.
 - No claim of a shipped LIVE Super VL score (scripts/config only; no receipt evidences an evaluated image call).
 - No claim of NVIDIA DGX Spark or any non-Fireworks GPU use.
-- No endorsement by Fireworks AI or NVIDIA — "built on" describes infrastructure, not sponsorship.
+- No endorsement by Fireworks AI or NVIDIA — "built on" describes infrastructure only.
